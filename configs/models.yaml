@@ -1,0 +1,12 @@
+# Proposed model IDs only. Confirm deployment names with the provider before enabling live runs.
+generator: Qwen/Qwen2.5-7B-Instruct
+embedder: BAAI/bge-m3
+judge: Qwen/Qwen2.5-32B-Instruct
+timeout_seconds: 15
+max_output_tokens: 64
+# Fill from the approved deployment. Context includes the completion for chat models.
+generator_context: null
+embedder_context: null
+judge_context: null
+embedding_dimension: null
+quota_tokens: null
