@@ -1,0 +1,223 @@
+{
+  "write": {
+    "arguments": {
+      "group_id": "project_red",
+      "episode_id": "E1",
+      "agent_id": "A",
+      "source": "manual:D1:3",
+      "speaker": "Mira",
+      "event_time": null,
+      "text": "Код стенда — RED-17."
+    },
+    "invalid": {
+      "group_id": "project_red",
+      "episode_id": "E1",
+      "agent_id": "A",
+      "source": "manual:D1:3",
+      "speaker": "Mira",
+      "event_time": null,
+      "text": "Код стенда — RED-17.",
+      "recorded_at": "2026-10-12T10:00:00Z"
+    },
+    "result": {
+      "group_id": "project_red",
+      "episode_id": "E1",
+      "recorded_at": "2026-10-12T10:00:00Z",
+      "status": "created",
+      "fact_ids": [
+        "F1"
+      ]
+    },
+    "empty": {
+      "group_id": "project_red",
+      "episode_id": "E0",
+      "recorded_at": "2026-10-12T10:00:00Z",
+      "status": "created",
+      "fact_ids": []
+    }
+  },
+  "search": {
+    "arguments": {
+      "group_id": "project_red",
+      "query": "Код стенда"
+    },
+    "invalid": {
+      "group_id": "project_red",
+      "query": "Код стенда",
+      "max_context_tokens": 100
+    },
+    "result": {
+      "facts": [
+        {
+          "fact_id": "F1",
+          "subject_id": "X",
+          "predicate": "code",
+          "value": "RED-17",
+          "object_id": null,
+          "evidence": {
+            "group_id": "project_red",
+            "episode_id": "E1",
+            "agent_id": "A",
+            "source": "manual:D1:3",
+            "speaker": "Mira",
+            "event_time": null,
+            "text": "Код стенда — RED-17.",
+            "recorded_at": "2026-10-12T10:00:00Z"
+          }
+        }
+      ]
+    },
+    "empty": {
+      "facts": []
+    }
+  },
+  "subgraph": {
+    "arguments": {
+      "group_id": "project_red",
+      "entity_id": "X",
+      "hops": 1
+    },
+    "invalid": {
+      "group_id": "project_red",
+      "entity_id": "X",
+      "hops": 0
+    },
+    "result": {
+      "entities": [
+        {
+          "entity_id": "X",
+          "name": "Стенд"
+        }
+      ],
+      "facts": [
+        {
+          "fact_id": "F1",
+          "subject_id": "X",
+          "predicate": "code",
+          "value": "RED-17",
+          "object_id": null,
+          "evidence": {
+            "group_id": "project_red",
+            "episode_id": "E1",
+            "agent_id": "A",
+            "source": "manual:D1:3",
+            "speaker": "Mira",
+            "event_time": null,
+            "text": "Код стенда — RED-17.",
+            "recorded_at": "2026-10-12T10:00:00Z"
+          }
+        }
+      ]
+    },
+    "empty": {
+      "entities": [],
+      "facts": []
+    }
+  },
+  "state_at": {
+    "arguments": {
+      "group_id": "project_red",
+      "entity_id": "X",
+      "at": "2026-10-12T10:00:00Z",
+      "known_at": "2026-10-12T10:00:00Z"
+    },
+    "invalid": {
+      "group_id": "project_red",
+      "entity_id": "X",
+      "at": "2026-10-12T10:00:00",
+      "known_at": "2026-10-12T10:00:00Z"
+    },
+    "result": {
+      "facts": [
+        {
+          "fact_id": "F3",
+          "subject_id": "X",
+          "predicate": "code",
+          "value": "RED-17",
+          "object_id": null,
+          "evidence": {
+            "group_id": "project_red",
+            "episode_id": "E3",
+            "agent_id": "A",
+            "source": "manual:D2:1",
+            "speaker": "Mira",
+            "event_time": "2026-10-11T06:00:00Z",
+            "text": "Код стенда — RED-17.",
+            "recorded_at": "2026-10-12T10:00:00Z"
+          }
+        }
+      ]
+    },
+    "empty": {
+      "facts": []
+    }
+  },
+  "conflicts": {
+    "arguments": {
+      "group_id": "project_red",
+      "fact_id": "F3"
+    },
+    "invalid": {
+      "group_id": "project_red",
+      "fact_id": ""
+    },
+    "result": {
+      "conflicting_facts": [
+        {
+          "fact_id": "F2",
+          "subject_id": "X",
+          "predicate": "code",
+          "value": "RED-18",
+          "object_id": null,
+          "evidence": {
+            "group_id": "project_red",
+            "episode_id": "E2",
+            "agent_id": "B",
+            "source": "manual:D1:4",
+            "speaker": "Mira",
+            "event_time": "2026-10-11T08:00:00Z",
+            "text": "Код стенда — RED-18.",
+            "recorded_at": "2026-10-12T10:00:00Z"
+          },
+          "overlap_from": "2026-10-11T08:00:00Z",
+          "overlap_to": null
+        }
+      ]
+    },
+    "empty": {
+      "conflicting_facts": []
+    }
+  },
+  "explain": {
+    "arguments": {
+      "group_id": "project_red",
+      "fact_id": "F1"
+    },
+    "invalid": {
+      "group_id": null,
+      "fact_id": "F1"
+    },
+    "result": {
+      "fact": {
+        "fact_id": "F1",
+        "subject_id": "X",
+        "predicate": "code",
+        "value": "RED-17",
+        "object_id": null,
+        "evidence": {
+          "group_id": "project_red",
+          "episode_id": "E1",
+          "agent_id": "A",
+          "source": "manual:D1:3",
+          "speaker": "Mira",
+          "event_time": null,
+          "text": "Код стенда — RED-17.",
+          "recorded_at": "2026-10-12T10:00:00Z"
+        }
+      }
+    },
+    "empty": {
+      "fact": null
+    }
+  }
+}
