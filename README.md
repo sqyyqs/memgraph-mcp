@@ -2,10 +2,11 @@
 
 [Русская версия](README.ru.md)
 
-An open MCP server for shared graph memory across multiple LLM agents is being developed on top of Neo4j. 
-The system supports storing facts with provenance information (agent, source, event time, and recording time), 
-temporal queries such as “state at time t,” retrieval of relevant subgraphs under a token-budget constraint, 
-and conflict detection when new facts are added.
+The project aims to build an open MCP server for shared graph memory across LLM agents
+using Neo4j. The v0 plan covers writing and searching facts over stdio with the author,
+source, event time and recording time. Temporal queries, token-budgeted subgraph retrieval
+and conflict detection are planned for later stages.
+[Project baseline and v0 scope (in Russian)](docs/project-status.md).
 
 **Research question:** Can a shared graph memory system with provenance, temporal reasoning,
 and token-budget-aware context retrieval preserve answer quality while reducing context size
